@@ -1,0 +1,27 @@
+inventory = {
+    Shoes: [{name: "slippers", price: 5, qty: 1},
+    {name: "sneakers", price: 70, qty: 1}],
+    hats: [{name: "straw", price: 15, qty: 1},
+    {name: "bucket", price: 60, qty: 1}],
+    foods: [{name: "pizza", price: 25, qty: 1},
+    {name: "ice cream", price: 2.50, qty: 1}],
+    bottles: [{name: "metal", price: 20, qty: 1},
+    {name: "plastic", price: 10, qty: 1}],
+    flags: [{name: "red", price: 5, qty: 1},
+    {name: "green", price: 5, qty: 1}],
+    toys: [{name: "legos", price: 55, qty: 1},
+    {name: "doll", price: 40, qty: 1}],
+    eletronics: [{name: "mouse", price: 25, qty: 1},
+    {name: "keyboard", price: 50, qty: 1}],
+    school_supplies: [{name: "pencil", price: 15, qty: 1},
+    {name: "pen", price: 20, qty: 1}],
+    games: [{name: "poker", price: 15, qty: 1},
+    {name: "uno", price: 20, qty: 1}],
+    clothes: [{name: "jacket", price: 125, qty: 1},
+    {name: "jean", price: 60, qty: 1}]
+}
+
+function filterDisplay(item){
+    
+
+}
