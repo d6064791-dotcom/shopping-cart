@@ -20,8 +20,50 @@ inventory = {
     clothes: [{name: "jacket", price: 125, qty: 1},
     {name: "jean", price: 60, qty: 1}]
 }
-
-function filterDisplay(item){
-    
-
+console.log(inventory.Shoes)
+let pressed = null
+let shoesButton = false
+let hatsButton = false
+let foodsButton = false
+let bottlesButton = false
+let flagsButton = false
+let toysButton = false
+let eletronicsButton = false
+let school_suppliesButton = false
+let gamesButton = false
+let clothesButton = false
+    if (shoesButton === true){
+        pressed = Shoes
+    }
+    else if (hatsButton === true){
+        pressed = hats
+    }
+    else if (foodsButton === true){
+        pressed = foods
+    }
+    else if (bottlesButton === true){
+        pressed = bottles
+    }
+    else if (flagsButton === true){
+        pressed = flags
+    }
+    else if (toysButton === true){
+        pressed = toys
+    }
+    else if (eletronicsButton === true){
+        pressed = eletronics
+    }
+    else if (school_suppliesButton === true){
+        pressed = school_supplies
+    }
+    else if (gamesButton === true){
+        pressed = games
+    } 
+    else if (clothesButton === true){
+        pressed = clothes
+    }                           
+function filterDisplay(category){
+    console.log(inventory.category)
 }
+filterDisplay("Shoes")
+
