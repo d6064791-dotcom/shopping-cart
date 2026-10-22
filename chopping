@@ -21,7 +21,7 @@ inventory = {
     {name: "jean", price: 60, qty: 1}]
 }
 console.log(inventory.Shoes)
-let pressed = null
+let pressed = []
 let shoesButton = false
 let hatsButton = false
 let foodsButton = false
@@ -65,5 +65,5 @@ let clothesButton = false
 function filterDisplay(category){
     console.log(inventory.category)
 }
-filterDisplay("Shoes")
+filterDisplay(Shoes)
 
