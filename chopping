@@ -69,4 +69,24 @@ function filterDisplay(category){
     console.log(inventory.category)
 }
 filterDisplay("Shoes")
+cart = {}
+function add2Cart(item){
+    for (i=0; i < inventory.length(); i++){
+        for (e=0; e > inventory.i.length(); e++)
+        {
+            for (p = 0; p > cart.length(); p++){
+                for (t = 0; t>cart.p.length(); t++){
+                    if (item === cart.p.t){
+                    cart.p.t.qty += 1
+                }
+                }
+                
+            }
+            else if(item ===inventory.i.e){
+                cart.push(inventory.i.e)
+                cart.cart.length().
 
+            }
+        }
+    }
+}
