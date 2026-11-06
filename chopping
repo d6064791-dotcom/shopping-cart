@@ -64,7 +64,23 @@ let clothesButton = false
     else if (clothesButton === true){
         pressed = clothes
     }        
-    */                   
+    */     
+   //make 1 html card, comment it out
+//select the container
+//forEach on items to inject to screen
+//select add cart buttons
+function inject(item) {
+  const container = document.querySelector(".container");
+  container.insertAdjacentHTML(
+    "beforeend",
+    `<div class="card">
+        <h2 class="card-header">${item.name}</h2>
+        <img src="${item.img}" alt="" />
+        <p>filler filler filler</p>
+      </div> `,
+  );
+  inject("yesy")
+}
 function filterDisplay(category){
     console.log(inventory.category)
 }
@@ -82,10 +98,9 @@ function add2Cart(item){
                 }
                 
             }
-            else if(item ===inventory.i.e){
+            if(item === inventory.i.e){
                 cart.push(inventory.i.e)
-                cart.cart.length().
-
+                cart.cart.length().item.qty = cart.cart.length().item.qty = 1
             }
         }
     }
