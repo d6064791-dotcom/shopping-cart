@@ -21,50 +21,7 @@ inventory = {
     {name: "jean", price: 60, qty: 1}]
 }
 console.log(inventory.Shoes)
-/*
-let pressed = []
-let shoesButton = false
-let hatsButton = false
-let foodsButton = false
-let bottlesButton = false
-let flagsButton = false
-let toysButton = false
-let eletronicsButton = false
-let school_suppliesButton = false
-let gamesButton = false
-let clothesButton = false
 
-    if (shoesButton === true){
-        pressed = Shoes
-    }
-    else if (hatsButton === true){
-        pressed = hats
-    }
-    else if (foodsButton === true){
-        pressed = foods
-    }
-    else if (bottlesButton === true){
-        pressed = bottles
-    }
-    else if (flagsButton === true){
-        pressed = flags
-    }
-    else if (toysButton === true){
-        pressed = toys
-    }
-    else if (eletronicsButton === true){
-        pressed = eletronics
-    }
-    else if (school_suppliesButton === true){
-        pressed = school_supplies
-    }
-    else if (gamesButton === true){
-        pressed = games
-    } 
-    else if (clothesButton === true){
-        pressed = clothes
-    }        
-    */     
    //make 1 html card, comment it out
 //select the container
 //forEach on items to inject to screen
@@ -84,7 +41,7 @@ function inject(item) {
 function filterDisplay(category){
     console.log(inventory.category)
 }
-filterDisplay("Shoes")
+filterDisplay(Shoes)
 cart = {}
 function add2Cart(item){
     for (i=0; i < inventory.length(); i++){
