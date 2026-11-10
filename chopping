@@ -41,28 +41,13 @@ function inject(item) {
   inject("yesy")
 }
 function filterDisplay(category){
-    inventory.forEach((id) => {if (category === category[id].cat){console.log(item)}})
-    
-    
+    const amountItems = 0
+    inventory.forEach((id) => {if (id.cat === category){console.log(id.name); amountItems +=1}})
+  if(amountItems === 0){console.log("no cat")}
 }
-filterDisplay("Shoes")
-cart = {}
+// filterDisplay("eee")
+cart = []
 function add2Cart(item){
-    for (i=0; i < inventory.length(); i++){
-        for (e=0; e > inventory.i.length(); e++)
-        {
-            for (p = 0; p > cart.length(); p++){
-                for (t = 0; t>cart.p.length(); t++){
-                    if (item === cart.p.t){
-                    cart.p.t.qty += 1
-                }
-                }
-                
-            }
-            if(item === inventory.i.e){
-                cart.push(inventory.i.e)
-                cart.cart.length().item.qty = cart.cart.length().item.qty = 1
-            }
-        }
-    }
+    inventory.foreach((id)=>{if(id.name === item ){cart.push(id);cart[cart.length - 1].qty = 1}})
+    
 }
