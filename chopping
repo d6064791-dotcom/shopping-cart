@@ -46,7 +46,7 @@ function filterDisplay(category){
   if(amountItems === 0){console.log("no cat")}
 }
 // filterDisplay("eee")
-let cart = [{name: "slippers", price: 5, qty: 1, cat: "shoes"}]
+let cart = [{name: "slippers", price: 5, qty: 2, cat: "shoes"}]
 function add2Cart(item){
       let added = 0
   
@@ -98,10 +98,28 @@ removed = 0
 // removei("slippers")
 // console.log(cart)
 // removei("shfg")
-function totalcart (){
-let amountMoney = 0 
-cart.forEach((item)=> amountMoney += item.price)
-return amountMoney
-}
-totalcart ()
+
+function totalcart(){
+amountMoney = 0 
+cart.forEach((item)=> amountMoney += item.price*item.qty)
 console.log(amountMoney)
+}
+//totalcart()
+
+function discount(code){
+  original = amountMoney
+  let usage = 0
+  
+  if (code === "off15"){
+    amountMoney=original*.85
+  }
+  else if (code === "off25"){
+    amountMoney=original*.75
+  }
+  else if (code === "off50"){
+    amountMoney=original*.5
+  }
+  else{
+    console.log(`${code} is invalid`)
+  }
+}
