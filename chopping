@@ -25,8 +25,11 @@ let cart = [{name: "slippers", price: 5, qty: 2, cat: "shoes"}, {name: "limitedS
 
 function inject(item) {
   const container = document.querySelector(".container");
+  //return first element with the .countainer trait in document
   container.insertAdjacentHTML(
+    //look at the container element
     "beforeend",
+    //put inside element
     `<div class="card">
         <h2 class="card-header">${item.name}</h2>
         <img src="${item.img}" alt="" />
@@ -36,14 +39,19 @@ function inject(item) {
 }
 //reminder to add class to button
 const buttons = document.querySelectorAll("button");
+// first element with button
 buttons.forEach((button) =>
+  //every button
   button.addEventListener("click", function (event) {
+    //add event click  and do function
     console.log(event.target.closest(".card").getAttribute("data-item"));
-    //go find item in array
-    //items[data-item]
+    //print target <> closest is getting element with card selector and get the info under data-item 
+    //task: go find item in array
+    //ex: items[data-item]
   }),
 );
 document.querySelector("form").addEventListener("submit", function (event) {
+  //get first element in doc with form and add the submit function to it 
   event.preventDefault();
   let x = document.querySelector("#coupon");
   console.log(x.value);
