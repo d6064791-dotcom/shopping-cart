@@ -30,13 +30,19 @@ function inject(item) {
     //look at the container element
     "beforeend",
     //put inside element
-    `<div class="card">
+    `<div class="card" data-item = "item">
         <h2 class="card-header">${item.name}</h2>
-        <img src="${item.img}" alt="" />
-        <p>filler filler filler</p>
+        <p>${item.cat}</p>
+        <h4>$${item.price}</h4>
+        <button>Add to Cart</button>
       </div> `,
   );
+  //<img src="${item.img}" alt="" />
 }
+for (const stuff in inventory){
+  inject(inventory[stuff])
+}
+
 //reminder to add class to button
 const buttons = document.querySelectorAll("button");
 // first element with button
@@ -53,12 +59,17 @@ buttons.forEach((button) =>
 document.querySelector("form").addEventListener("submit", function (event) {
   //get first element in doc with form and add the submit function to it 
   event.preventDefault();
+  //default is 'refreshing' stop it from doing so
   let x = document.querySelector("#coupon");
+  //get coupon element from document 
   console.log(x.value);
+  //print the value of variable 
   x.value = "";
+  //reset it to nothing 
 });
 function showCart() {
   document.querySelector(".pop").style.display = "flex";
+  //get the pop element go to the style and set the display variable inside to flex
 }
 showCart();
 
