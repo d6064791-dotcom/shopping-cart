@@ -30,7 +30,7 @@ function inject(item) {
     //look at the container element
     "beforeend",
     //put inside element
-    `<div class="card" data-item = "item">
+    `<div class="card"  data-cat = "${item.cat}">
         <h2 class="card-header">${item.name}</h2>
         <p>${item.cat}</p>
         <h4>$${item.price}</h4>
@@ -42,6 +42,7 @@ function inject(item) {
 for (const stuff in inventory){
   inject(inventory[stuff])
 }
+
 
 //reminder to add class to button
 const buttons = document.querySelectorAll("button");
@@ -73,7 +74,17 @@ function showCart() {
 }
 showCart();
 
-
+function filterByCat(cat) {
+  document.querySelectorAll(".card").forEach((card) => {
+    let cardCat = card.getAttribute("data-cat");
+    if (cat === cardCat || cat === "all") {
+      card.style.display = "";
+    } else {
+      card.style.display = "none";
+    }
+  });
+}
+filterByCat("shoes");
 
 //
 function filterDisplay(category){
