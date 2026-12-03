@@ -24,13 +24,13 @@ let cart = [{name: "slippers", price: 5, qty: 2, cat: "shoes"}, {name: "limitedS
 // console.log(inventory[1].cat)
 
 function inject(item,classUsed,cardClass) {
-  const classUsed = document.querySelector(`".${classUsed}"`);
+  const selected = document.querySelector(`.${classUsed}`);
   //return first element with the .countainer trait in document
-  container.insertAdjacentHTML(
+  selected.insertAdjacentHTML(
     //look at the container element
     "beforeend",
     //put inside element
-    `<div class= "${cardClass}" data-cat = "${item.cat}">
+    `<div class= "${cardClass}" data-cat = "${item.cat}" data-item= "${item.name}">
         <h2 class="card-header">${item.name}</h2>
         <p>${item.cat}</p>
         <h4>$${item.price}</h4>
@@ -40,7 +40,11 @@ function inject(item,classUsed,cardClass) {
   //<img src="${item.img}" alt="" />
 }
 for (const stuff in inventory){
-  inject(inventory[stuff],container,cardBig)
+  inject(inventory[stuff],"container","cardBig")
+}
+
+for (const stuff in cart){
+  inject(cart[stuff],"pop","cardSmall")
 }
 
 

@@ -7,10 +7,11 @@
 }
 .cardSmall {
   background-color: rgb(255, 217, 0);
-  width: 350px;
-  height: 450px;
-  margin-bottom: 10px; 
+  width: 150px;
+  height: 200px;
+  margin-bottom: 5px; 
   text-align: center;
+
 }
 .container {
   display: flex;
@@ -28,4 +29,7 @@
   left: 50%;
   background-color: rgb(129, 14, 14);
   transform: translate(-50%, -50%);
+    flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-around;
 }
