@@ -29,7 +29,7 @@
   left: 50%;
   background-color: rgb(129, 14, 14);
   transform: translate(-50%, -50%);
-    flex-direction: row;
+  flex-direction: row;
   flex-wrap: wrap;
   justify-content: space-around;
 }
